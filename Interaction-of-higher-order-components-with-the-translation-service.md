@@ -8,7 +8,9 @@ Therefore, it does not know when the language changes.
 Getting the page to re-display an error message in a new language
 when the language changes was a challenge.
 I was able to accomplish this by means of
-[componentWillReceiveProps() and forceUpdate()](https://facebook.github.io/react/docs/react-component.html).
+[componentWillReceiveProps() and forceUpdate()](https://facebook.github.io/react/docs/react-component.html)
+in the top-level component returned by
+[src/alc.jsx](https://github.com/lsiden/react-component-multi-lingual-form-demo/blob/master/src/alc.jsx).
 
 This may not be a typical use-case.
 Normally, we would like to set the language based on the HTTP
