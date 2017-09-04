@@ -19,7 +19,9 @@ However, the component returned by src/alc.jsx depends on other features
 such as the actual language dictionaries.
 
 In order to make my tests as independent as possible from implementation,
-my test had to wrap the top-level component in react-redux
+my test in 
+[alc.spec.jsx](https://github.com/lsiden/react-component-multi-lingual-form-demo/blob/master/src/__test__/alc.spec.jsx)
+had to wrap the top-level component in react-redux
 [Provider](https://github.com/reactjs/react-redux/blob/master/docs/api.md#provider-store)
 component.
 This required providing a reducer function, and action-creator,
