@@ -13,6 +13,8 @@ and validation error messages in more than one language.
 
 * Webpack configs for dev, demo, and production.
 * Encapsulates Redux in component so that consumer of component does not need to be aware of Redux.
+* Uses a [higher-order component](https://facebook.github.io/react/docs/higher-order-components.html)
+to standardize form-input validation.
 * Automated testing with
 [Jest](https://facebook.github.io/jest/)
 and [Enzyme](https://github.com/airbnb/enzyme).
